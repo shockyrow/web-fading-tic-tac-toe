@@ -121,8 +121,7 @@
   const CIRCLE = '⭕';
   const EMPTY = '';
 
-  const history = [];
-
+  let history = [];
   let crossTurn = true;
 
   function play(e) {
@@ -142,6 +141,7 @@
   }
 
   function newGame() {
+    history = [];
     crossTurn = true;
 
     for (const btn of document.querySelectorAll('.game button')) {
